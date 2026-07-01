@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Psychotherapie darf nicht kaputtgespart werden</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #111;
+  color: white;
+  font-family: Arial, sans-serif;
+  line-height: 1.7;
+}
+
+.container {
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 30px 20px 60px;
+}
+
+h1 {
+  font-size: 34px;
+  line-height: 1.2;
+  margin-bottom: 25px;
+}
+
+h2 {
+  margin-top: 40px;
+  font-size: 24px;
+}
+
+p {
+  font-size: 17px;
+}
+
+.box {
+  background: #1b1b1b;
+  border: 1px solid #333;
+  border-radius: 18px;
+  padding: 20px;
+  margin: 20px 0;
+}
+
+.warning {
+  background: #241616;
+  border: 1px solid #8f3030;
+}
+
+textarea {
+  width: 100%;
+  background: #0d0d0d;
+  color: white;
+  border: 1px solid #444;
+  border-radius: 12px;
+  padding: 16px;
+  font-size: 15px;
+  line-height: 1.7;
+  resize: vertical;
+  margin-top: 10px;
+  white-space: pre-wrap;
+}
+
+.subject-box {
+  min-height: 90px;
+}
+
+.message-box {
+  min-height: 950px;
+}
+
+button,
+.link-button {
+  width: 100%;
+  padding: 15px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 999px;
+  background: white;
+  color: black;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+  text-align: center;
+}
+
+button:hover,
+.link-button:hover {
+  opacity: 0.9;
+}
+
+.copied {
+  margin-top: 10px;
+  color: #9cff9c;
+  display: none;
+  font-size: 14px;
+}
+
+.small {
+  font-size: 14px;
+  opacity: 0.8;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <h1>Psychotherapie darf nicht kaputtgespart werden</h1>
+
+  <div class="box warning">
+    <p>
+      Am <strong>10.07.</strong> soll ein Gesetz beschlossen werden, das laut vielen Psychotherapeut*innen zu einer massiven Verschärfung der Versorgungslage führen könnte — mit bis zu <strong>25% weniger Therapieplätzen für Kassenpatient*innen</strong>.
+    </p>
+
+    <p>
+      Die psychotherapeutische Versorgung ist jetzt schon komplett überlastet. Menschen warten oft Monate oder Jahre auf Hilfe.
+      Noch weniger Plätze heißt für viele nicht einfach nur länger warten.
+      Es heißt, weiter zu zerbrechen, weiter zu chronifizieren — bis aus einer behandelbaren Krise ein lebensbedrohlicher Zustand wird.
+    </p>
+  </div>
+
+  <p>
+    Wenn dir psychische Gesundheit wichtig ist, kannst du in nur wenigen Minuten helfen.
+    Schreib deinen lokalen Bundestagsabgeordneten und mach Druck.
+  </p>
+
+  <h2>1. Finde deine lokalen Abgeordneten</h2>
+
+  <div class="box">
+    <p>
+      Suche hier anhand deiner Stadt oder Postleitzahl deine zuständigen Bundestagsabgeordneten.
+      Je mehr Menschen ihre lokalen Vertreter direkt anschreiben, desto größer wird der Druck.
+    </p>
+
+    <a class="link-button" href="https://www.bundestag.de/abgeordnete" target="_blank">
+      Abgeordnete finden
+    </a>
+  </div>
+
+  <h2>2. Betreff kopieren</h2>
+
+  <div class="box">
+    <textarea id="subject" class="subject-box" readonly>Psychotherapeutische Versorgung ist Investition in gesellschaftliche Stabilität und wirtschaftliches Potenzial</textarea>
+
+    <button onclick="copyText('subject', 'copied-subject')">
+      Betreff kopieren
+    </button>
+
+    <div class="copied" id="copied-subject">
+      Betreff kopiert.
+    </div>
+  </div>
+
+  <h2>3. Mustertext kopieren</h2>
+
+  <div class="box">
+    <p class="small">
+      Bitte kurz personalisieren: Name, Wohnort und ggf. eigene Perspektive.
+    </p>
+
+<textarea id="message" class="message-box" readonly>Sehr geehrte/r [Name],
+
+ich schreibe Ihnen als Bürger/in aus [Wohnort], weil die psychotherapeutische Versorgung in Deutschland an einem Punkt angekommen ist, an dem sie nicht nur individuelles Leid verursacht, sondern enorme gesellschaftliche und wirtschaftliche Folgekosten produziert.
+
+Aus aktuellem Anlass wende ich mich heute besonders an Sie, da am 10.07. ein Gesetz beschlossen werden soll, das nach Einschätzung vieler Psychotherapeutinnen zu einer weiteren massiven Verschärfung der Versorgungslage und zu bis zu 25% weniger Therapieplätzen für Kassenpatientinnen führen könnte.
+
+Wenn Menschen monatelang oder länger auf passende Hilfe warten, bleibt ihre Erkrankung nicht einfach stehen. Sie verschlechtert sich oft. Symptome chronifizieren, Arbeitsfähigkeit geht verloren, Klinikaufenthalte werden wahrscheinlicher, und langfristige Erwerbsunfähigkeit wird zum realen Risiko.
+
+Und ich sehe darin nicht nur ein menschliches, sondern auch ein strukturelles und wirtschaftliches Problem.
+
+Eine Gesellschaft funktioniert dann am effizientesten, wenn Menschen die Unterstützung und Rahmenbedingungen bekommen, die sie individuell brauchen, um ihr Potenzial entfalten zu können. Nicht, wenn sie permanent gegen ihre eigenen Grenzen und gegen ein unpassendes System arbeiten müssen.
+
+Gerade neurodivergente und hochbegabte Menschen sind davon überdurchschnittlich betroffen. Viele von ihnen haben Fähigkeiten, Denkweisen und Perspektiven, die für Innovation, Wissenschaft, Technologie, Kunst und gesellschaftlichen Fortschritt von enormem Wert sind. Nicht selten sind es genau diese Menschen, die außergewöhnliche Lösungen entwickeln, komplexe Systeme verstehen oder neue Wege sichtbar machen.
+
+Doch wenn diese Menschen aufgrund mangelnder Unterstützung psychisch erkranken, chronifizieren oder vollständig aus dem System fallen, verliert nicht nur der einzelne Mensch.
+
+Die Gesellschaft verliert.
+
+Die Wirtschaft verliert.
+
+Der Fortschritt verliert.
+
+Es ist aus meiner Sicht kurzsichtig, psychotherapeutische Versorgung primär als Kostenpunkt zu betrachten. Denn die tatsächlichen Kosten entstehen oft erst dort, wo Hilfe zu spät kommt: durch Arbeitsausfälle, stationäre Aufenthalte, Bürgergeld, Frühverrentung und ungenutztes Potenzial.
+
+Jeder Mensch, der stabilisiert wird, kann wieder beitragen. Jeder Mensch, der verstanden und passend unterstützt wird, kann produktiv werden. Und jeder Mensch, dessen Potenzial nicht verloren geht, ist langfristig ein Gewinn für die gesamte Gesellschaft.
+
+Ich möchte Sie deshalb konkret fragen:
+
+• Wie setzen Sie sich für den Ausbau psychotherapeutischer Kassensitze ein?
+
+• Welche Maßnahmen unterstützen Sie, um Wartezeiten deutlich zu verkürzen?
+
+• Wie wollen Sie sicherstellen, dass auch Menschen mit komplexen, spezialisierten oder neurodivergenten Bedarfen rechtzeitig passende Hilfe erhalten?
+
+Psychische Gesundheit ist keine Nebensache, sondern das Fundament für gesellschaftliche Stabilität, wirtschaftliche Leistungsfähigkeit und langfristigen Fortschritt.
+
+Wer hier spart, spart oft nur kurzfristig und zahlt langfristig deutlich mehr.
+
+Mit freundlichen Grüßen
+
+[Dein Name]</textarea>
+
+    <button onclick="copyText('message', 'copied-message')">
+      Mustertext kopieren
+    </button>
+
+    <div class="copied" id="copied-message">
+      Mustertext kopiert.
+    </div>
+  </div>
+
+  <h2>4. Text per Mail abschicken</h2>
+
+  <div class="box">
+    <p>
+      Öffne jetzt deinen Mail-Anbieter, füge die kopierten Inhalte ein und schick die Mail an deine lokalen Abgeordneten ab.
+    </p>
+
+    <p class="small">
+      Falls der Button nicht funktioniert, öffne einfach deine Mail-App oder deinen Mail-Anbieter manuell.
+    </p>
+
+    <a class="link-button" href="mailto:">
+      Mail-Anbieter öffnen
+    </a>
+  </div>
+
+  <h2>Warum das wichtig ist</h2>
+
+  <div class="box">
+    <p>
+      Politik reagiert oft erst, wenn genug Menschen Druck machen. Eine einzelne Mail wirkt vielleicht klein, aber viele Mails gleichzeitig zeigen: Dieses Thema kann nicht einfach ignoriert werden.
+    </p>
+
+    <p>
+      Es geht nicht nur um längere Wartezeiten. Es geht um Chronifizierung, Arbeitsunfähigkeit, Klinikaufenthalte und im schlimmsten Fall um Leben und Tod.
+    </p>
+
+    <p>
+      Psychische Gesundheit betrifft uns alle. Ein Verlust, ein Übergriff, eine Krankheit oder eine Krise können jede Person plötzlich in eine Situation bringen, in der schnelle Hilfe notwendig ist.
+    </p>
+
+    <p>
+      Bitte teile diese Seite weiter, wenn du kannst. Je mehr Menschen schreiben, desto größer wird der Druck.
+    </p>
+  </div>
+
+  <div class="box warning">
+    <p>
+      <strong>Danke, dass du dir die Zeit nimmst.</strong><br>
+      Diese paar Minuten können helfen, zu verhindern, dass ein ohnehin überlastetes System noch weiter kaputtgespart wird.
+    </p>
+  </div>
+
+</div>
+
+<script>
+function copyText(textareaId, messageId) {
+  const textarea = document.getElementById(textareaId);
+  const copiedMessage = document.getElementById(messageId);
+
+  navigator.clipboard.writeText(textarea.value).then(() => {
+    copiedMessage.style.display = "block";
+
+    setTimeout(() => {
+      copiedMessage.style.display = "none";
+    }, 2000);
+  }).catch(() => {
+    alert("Kopieren fehlgeschlagen. Bitte manuell markieren.");
+  });
+}
+</script>
+
+</body>
+</html>
